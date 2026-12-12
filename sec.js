@@ -68,6 +68,10 @@ setTimeout(function(){location.reload()},4000);
  re--;
  localStorage.setItem('re',re);
    sp.innerHTML=`(${re})`;
+     for(i=1;i<10;i++)
+   {
+      document.getElementById('div'+i).style.pointerEvents="none";
+   }
    if(re==0&&r>t)
    {
       title.innerHTML='X WINNER IN THE GAME';
