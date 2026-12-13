@@ -173,6 +173,8 @@ function game(value)
     element.classList.add('frame');
     turn='o';
     title.innerHTML='o';
+    element.innerHTML
+    element.style.pointerEvents="none"
  }
 else if(turn==='o' && element.innerHTML == ''){
     element.innerHTML='o';
