@@ -182,6 +182,7 @@ else if(turn==='o' && element.innerHTML == ''){
      element.classList.add('frame');
     turn='x';
     title.innerHTML='x';
+    element.style.pointerEvents="none"
  }
  com();
   
