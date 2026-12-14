@@ -79,19 +79,21 @@ padding-left: 30px;
     margin-top:160px ;
     margin-bottom: 20px;
     width: 150px;
-    padding:10px 53px;
+    padding:10px ;
+    padding-right: 50px ;
+    padding-left:70px ;
     background-color:#1D2A3A;
     font-size: 30px;
-    color: azure;
+    color: rgba(255, 255, 255, 0.8);
     
 }
 #sp
 {
-margin-right: 60px;
+
 font-size: 30px;
 font-weight: 400;
  color: rgb(207, 220, 238);
- 
+ padding-left:15px;
 }
 @keyframes anmy
 {
